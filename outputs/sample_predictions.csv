@@ -1,0 +1,6 @@
+text,true_label,predicted_label,confidence,status
+Nobody gives a fuck what you tolerate,reaction,reaction,0.3688189685344696,correct
+I can’t remember where I saw this but wasn’t he whining to his agent about his legacy after he won a ring? Saying how his agent told him people would respect him after winning the ring with gsw,analysis,analysis,0.49267107248306274,correct
+"An article from over a month ago randomly getting aggregated. An incredibly written article by the way, one of the best I've ever read. Most people will not read it because of its length but if you have any attention span left it is fantastic and the experience of reading it cannot be aggregated.",analysis,analysis,0.4552862048149109,correct
+"He's so good that despite being the all-time leading scorer in NBA history, his 'signature' move has to be the chase down block.",hot_take,analysis,0.49534645676612854,wrong
+Some of these clips don’t even make sense..absolutely mind blowing,hot_take,analysis,0.3831518590450287,wrong

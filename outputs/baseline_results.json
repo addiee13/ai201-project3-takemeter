@@ -1,0 +1,449 @@
+{
+  "provider": "offline",
+  "model": "codex-offline-rules",
+  "accuracy": 0.9591836734693877,
+  "classification_report": {
+    "analysis": {
+      "precision": 0.9473684210526315,
+      "recall": 1.0,
+      "f1-score": 0.972972972972973,
+      "support": 18.0
+    },
+    "hot_take": {
+      "precision": 0.9333333333333333,
+      "recall": 1.0,
+      "f1-score": 0.9655172413793104,
+      "support": 14.0
+    },
+    "reaction": {
+      "precision": 1.0,
+      "recall": 0.8823529411764706,
+      "f1-score": 0.9375,
+      "support": 17.0
+    },
+    "accuracy": 0.9591836734693877,
+    "macro avg": {
+      "precision": 0.960233918128655,
+      "recall": 0.9607843137254902,
+      "f1-score": 0.9586634047840944,
+      "support": 49.0
+    },
+    "weighted avg": {
+      "precision": 0.9616183315431436,
+      "recall": 0.9591836734693877,
+      "f1-score": 0.9585358141392626,
+      "support": 49.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      18,
+      0,
+      0
+    ],
+    [
+      0,
+      14,
+      0
+    ],
+    [
+      1,
+      1,
+      15
+    ]
+  ],
+  "predictions": [
+    {
+      "text": "He's so good that despite being the all-time leading scorer in NBA history, his 'signature' move has to be the chase down block.",
+      "true_label": "hot_take",
+      "predicted_label": "hot_take",
+      "reason": "Makes a basketball judgment without enough explicit support to count as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Nobody gives a fuck what you tolerate",
+      "true_label": "reaction",
+      "predicted_label": "reaction",
+      "reason": "Very short statement that reads more like a reaction than an argued claim.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "I can\u2019t remember where I saw this but wasn\u2019t he whining to his agent about his legacy after he won a ring? Saying how his agent told him people would respect him after winning the ring with gsw",
+      "true_label": "analysis",
+      "predicted_label": "analysis",
+      "reason": "Contains reasoning structure, supporting detail, or enough context to read as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "An article from over a month ago randomly getting aggregated. An incredibly written article by the way, one of the best I've ever read. Most people will not read it because of its length but if you have any attention span left it is fantastic and the experience of reading it cannot be aggregated.",
+      "true_label": "analysis",
+      "predicted_label": "analysis",
+      "reason": "Contains reasoning structure, supporting detail, or enough context to read as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Still don't understand why people are attacking people over a pointless basketball game",
+      "true_label": "analysis",
+      "predicted_label": "analysis",
+      "reason": "Contains reasoning structure, supporting detail, or enough context to read as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Don\u2019t think they have draft picks. Dallas would have been better example",
+      "true_label": "analysis",
+      "predicted_label": "analysis",
+      "reason": "Contains reasoning structure, supporting detail, or enough context to read as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Underdog? Lol, durant is delusional",
+      "true_label": "reaction",
+      "predicted_label": "hot_take",
+      "reason": "Makes a basketball judgment without enough explicit support to count as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Great broadcast call as well",
+      "true_label": "reaction",
+      "predicted_label": "reaction",
+      "reason": "Short or emotional response without sustained basketball reasoning.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Forget them picks man! ...but also let's draft some nice rookies",
+      "true_label": "analysis",
+      "predicted_label": "analysis",
+      "reason": "Contains reasoning structure, supporting detail, or enough context to read as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "I built a free NBA stats/history site focused on visualization rather than giant tables. Everything is displayed through interactive charts and dashboards, from season stats and advanced metrics to percentiles, career ratings, awards, championships, and team stints. The goal is to add context to the numbers. A 25 PPG season, for example, can be viewed alongside league percentiles and era-adjusted comparisons. If you\u2019ve ever gone down a Basketball Reference rabbit hole comparing players across eras, this is basically my attempt to make that experience more visual. Feedback, feature ideas, and bug reports are always welcome. www.bball-statline.com",
+      "true_label": "analysis",
+      "predicted_label": "analysis",
+      "reason": "Contains reasoning structure, supporting detail, or enough context to read as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Whatever he has to keep telling himself",
+      "true_label": "reaction",
+      "predicted_label": "reaction",
+      "reason": "Very short statement that reads more like a reaction than an argued claim.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Yes, no, maybe I don't know",
+      "true_label": "reaction",
+      "predicted_label": "reaction",
+      "reason": "Short or emotional response without sustained basketball reasoning.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "What\u2019s with all the LeBron career highlight posts?",
+      "true_label": "reaction",
+      "predicted_label": "reaction",
+      "reason": "Short or emotional response without sustained basketball reasoning.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Some of these clips don\u2019t even make sense..absolutely mind blowing",
+      "true_label": "hot_take",
+      "predicted_label": "hot_take",
+      "reason": "Makes a basketball judgment without enough explicit support to count as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "there's a surprising amount of players still in the league from this clip, including Mason Plumlee and Taj Gibson",
+      "true_label": "analysis",
+      "predicted_label": "analysis",
+      "reason": "Contains reasoning structure, supporting detail, or enough context to read as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Another Pelinka masterclass",
+      "true_label": "analysis",
+      "predicted_label": "analysis",
+      "reason": "Contains reasoning structure, supporting detail, or enough context to read as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "If you don't like him at his Westbrick, you don't deserve him at his Bestbrook.",
+      "true_label": "analysis",
+      "predicted_label": "analysis",
+      "reason": "Contains reasoning structure, supporting detail, or enough context to read as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "this shit is so disgusting omg, ppl can\u2019t enjoy the fucking gang anymore",
+      "true_label": "reaction",
+      "predicted_label": "reaction",
+      "reason": "Short or emotional response without sustained basketball reasoning.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "I hope they have Bill Kennedy read the results of the independent investigation like he\u2019s doing one of his challenge decisions. Bill steps to the podium, microphone up: \u201cAfter extensive review\u2026 at first glance, the information presented by Pablo Torre was indeed compelling.\u201d Brief pause. Crowd murmurs. \u201cThe narrative suggested coordinated financial activity\u2026 overlapping relationships\u2026 and timing that, on the surface, appeared suspicious.\u201d Longer pause. He looks up. \u201cHOWEVER.\u201d The arena goes silent. \u201cUpon further review of the actual facts\u2026\u201d Measured. Calm. Almost sympathetic. \u201cIt was determined that speculative framing, selective sequencing of events, and repeated implication without direct proof do not constitute cap circumvention.\u201d Another beat. \u201cEndorsement agreements were largely unpaid. Investments failed to result in player compensation. Property transactions occurred at market value. And charitable relationships predated all alleged misconduct.\u201d He nods once, as if confirming it to himself. \u201cAs such\u2026\u201d Final pause. This is where people lose it. \u201cThe ruling on the floor stands.\u201d He raises his hand. \u201cThe challenge is UNSUCCESSFUL.\u201d \u201cPablo Torre will be charged with one lost timeout.\u201d Turns. Walks away. Absolute mayhem",
+      "true_label": "analysis",
+      "predicted_label": "analysis",
+      "reason": "Contains reasoning structure, supporting detail, or enough context to read as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "the way he sells the behind the back and still gets to the rim is just insane. prime LeBron was a cheat code",
+      "true_label": "hot_take",
+      "predicted_label": "hot_take",
+      "reason": "Makes a basketball judgment without enough explicit support to count as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "the depth in the 8-14 range this year is lowkey crazy. been watching a lot of tape and there's like 5-6 wings who'd be lottery locks in most other drafts. some teams are gonna get steals",
+      "true_label": "reaction",
+      "predicted_label": "analysis",
+      "reason": "Contains reasoning structure, supporting detail, or enough context to read as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Wait, so the Knicks have a trophy, Mikal AND the 24th and 31st picks???",
+      "true_label": "analysis",
+      "predicted_label": "analysis",
+      "reason": "Contains reasoning structure, supporting detail, or enough context to read as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Why would this happen. It was a fair trade. The Clippers lost commodities to get it. This is not a pick the Clippers earned.",
+      "true_label": "analysis",
+      "predicted_label": "analysis",
+      "reason": "Contains reasoning structure, supporting detail, or enough context to read as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "We don\u2019t have a pick anyway but Cronin will do what\u2019s best for the team regardless of any HC input.",
+      "true_label": "hot_take",
+      "predicted_label": "hot_take",
+      "reason": "Makes a basketball judgment without enough explicit support to count as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "The Big Three finally got the championship they were built for.",
+      "true_label": "hot_take",
+      "predicted_label": "hot_take",
+      "reason": "Makes a basketball judgment without enough explicit support to count as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "El Jefe forever!",
+      "true_label": "reaction",
+      "predicted_label": "reaction",
+      "reason": "Short or emotional response without sustained basketball reasoning.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Honestly, after all the crap being done and posted and likely exaggerated online after games 3 and 4 you knew some San Antonio fan was going to be stupid and want \"revenge\" especially after the loss. Stupid ass shit from morons from both fanbases (the perpetrators in NY and in San Antonio, not the victims to be clear before some asshat accuses me of victim blaming).",
+      "true_label": "analysis",
+      "predicted_label": "analysis",
+      "reason": "Contains reasoning structure, supporting detail, or enough context to read as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "That 2016-2017 MVP season from Russ was one of the best \u201cfuck you I\u2019m gonna do this myself\u201d runs I\u2019ve seen from a player. The roster around him was far from ideal for him, but he literally did everything he could on the floor to win.",
+      "true_label": "analysis",
+      "predicted_label": "analysis",
+      "reason": "Contains reasoning structure, supporting detail, or enough context to read as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Kerr would do an amazing job with Wemby and the Spurs",
+      "true_label": "hot_take",
+      "predicted_label": "hot_take",
+      "reason": "Makes a basketball judgment without enough explicit support to count as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "That is also an incredible catch and finish. Making it look so easy.",
+      "true_label": "hot_take",
+      "predicted_label": "hot_take",
+      "reason": "Makes a basketball judgment without enough explicit support to count as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Fuck it let's keep the old highlights coming it's the off season this was sick",
+      "true_label": "hot_take",
+      "predicted_label": "hot_take",
+      "reason": "Makes a basketball judgment without enough explicit support to count as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "legit would float yet still body people regularly, i wish i was into basketball heavy during this time smh",
+      "true_label": "hot_take",
+      "predicted_label": "hot_take",
+      "reason": "Makes a basketball judgment without enough explicit support to count as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Jesus this is so incredibly pathetic. You can own up to the burners but use THIS logic when joining an active potential GOAT team/ the team that just bounced you? Clown shit.",
+      "true_label": "analysis",
+      "predicted_label": "analysis",
+      "reason": "Contains reasoning structure, supporting detail, or enough context to read as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Cant be pouring no michelob on your face",
+      "true_label": "reaction",
+      "predicted_label": "reaction",
+      "reason": "Very short statement that reads more like a reaction than an argued claim.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "itsreal85 memories",
+      "true_label": "reaction",
+      "predicted_label": "reaction",
+      "reason": "Very short statement that reads more like a reaction than an argued claim.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "the most athletic player ever",
+      "true_label": "reaction",
+      "predicted_label": "reaction",
+      "reason": "Short or emotional response without sustained basketball reasoning.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "> but I knocked down the like, \"not giving a fuck\" ladder with that too, you know what I'm saying? no, kevin, i don't. nobody says this",
+      "true_label": "hot_take",
+      "predicted_label": "hot_take",
+      "reason": "Makes a basketball judgment without enough explicit support to count as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Watching 1st stint cleveland lebron play is so funny because of how apparent the skill difference is between him and everyone else. That's a huge reason why he's been able to dominate for so long man was way ahead of his time.",
+      "true_label": "analysis",
+      "predicted_label": "analysis",
+      "reason": "Contains reasoning structure, supporting detail, or enough context to read as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Are NBA front offices enabling this addictive behavior?",
+      "true_label": "reaction",
+      "predicted_label": "reaction",
+      "reason": "Short or emotional response without sustained basketball reasoning.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Man shut up KD. You know exactly what you did",
+      "true_label": "hot_take",
+      "predicted_label": "hot_take",
+      "reason": "Makes a basketball judgment without enough explicit support to count as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "CJ knows how apron rules work.",
+      "true_label": "reaction",
+      "predicted_label": "reaction",
+      "reason": "Short or emotional response without sustained basketball reasoning.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "NBA CJ is the other way buddy (btw I loved this)",
+      "true_label": "hot_take",
+      "predicted_label": "hot_take",
+      "reason": "Makes a basketball judgment without enough explicit support to count as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Hey look two of the biggest liars in the league",
+      "true_label": "analysis",
+      "predicted_label": "analysis",
+      "reason": "Contains reasoning structure, supporting detail, or enough context to read as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "Give the 5th pick to the Lakers",
+      "true_label": "reaction",
+      "predicted_label": "reaction",
+      "reason": "Very short statement that reads more like a reaction than an argued claim.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "What the hell is wrong with people",
+      "true_label": "reaction",
+      "predicted_label": "reaction",
+      "reason": "Short or emotional response without sustained basketball reasoning.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "\"I dont give a fuck\" \\-man who famously made multiple burner accounts to argue with fans on and call his teammates retar ded",
+      "true_label": "hot_take",
+      "predicted_label": "hot_take",
+      "reason": "Makes a basketball judgment without enough explicit support to count as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "He got destroyed and IG was not even popular then. Seeing this clip fresh today would bring out the homophobes in record numbers",
+      "true_label": "analysis",
+      "predicted_label": "analysis",
+      "reason": "Contains reasoning structure, supporting detail, or enough context to read as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "WHAT A PERFECT ENDING",
+      "true_label": "reaction",
+      "predicted_label": "reaction",
+      "reason": "Short or emotional response without sustained basketball reasoning.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    },
+    {
+      "text": "More teams should try to be like the suns man. It\u2019s cool to see actual news break during the offseason. Never thought I\u2019d see the day. Good job suns",
+      "true_label": "hot_take",
+      "predicted_label": "hot_take",
+      "reason": "Makes a basketball judgment without enough explicit support to count as analysis.",
+      "provider": "offline",
+      "model": "codex-offline-rules"
+    }
+  ]
+}
